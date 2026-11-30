@@ -25,3 +25,21 @@ Thumbs.db
 
 # Jupyter
 .ipynb_checkpoints/
+
+# Virtual environments (all nested folders)
+**/.venv/
+**/.venv*/
+**/venv/
+**/venv*/
+
+# Python generated files
+**/__pycache__/
+**/.pytest_cache/
+*.pyc
+
+# Jupyter generated files
+**/.ipynb_checkpoints/
+
+# Local secrets
+**/.env
+**/.env.*
